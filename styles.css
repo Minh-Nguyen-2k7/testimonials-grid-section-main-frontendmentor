@@ -1,0 +1,190 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --purple-50: hsl(260, 100%, 95%);
+    --purple-300: hsl(264, 82%, 80%);
+    --purple-500: hsl(263, 55%, 52%);
+    --white: hsl(0, 0%, 100%);
+    --grey-100: hsl(214, 17%, 92%);
+    --grey-200: hsl(0, 0%, 81%);
+    --grey-400: hsl(224, 10%, 45%);
+    --grey-500: hsl(217, 19%, 35%);
+    --dark-blue: hsl(219, 29%, 14%);
+    --black: hsl(0, 0%, 7%);
+}
+
+body{
+    font-size: 0.8125rem;
+    font-weight: 500;
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    background-color: var(--grey-100);
+    color: var(--grey-100);
+}
+
+main{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    border-radius: 10rem;
+    width: 2rem;
+    height: 2rem;
+    object-fit: cover;
+    border: 2px solid var(--purple-300);
+}
+
+h1{
+    font-size: 1.1875rem;
+}
+
+
+.grid-container{
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.card{
+    border-radius: 0.5rem;
+    padding: 2.5rem 2.5rem 2rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    box-shadow: 30px 40px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card-1{
+    background-color: var(--purple-500);
+    color: var(--grey-200);
+    background-image: url("./images/bg-pattern-quotation.svg");
+    background-repeat: no-repeat;
+    background-position: top right 15%;
+}
+
+.card-1 .name{
+    color: var(--grey-100);
+}
+
+.card-1 h1{
+    color: var(--grey-100);
+}
+
+.card-2{
+    background-color: var(--grey-500);
+    color: var(--grey-200);
+}
+.card-2 img{
+    border: none;
+}
+
+.card-2 .name{
+    color: var(--grey-100);
+}
+
+.card-2 h1{
+    color: var(--grey-100);
+}
+
+.card-3{
+    background-color: var(--white);
+    color: var(--grey-400);
+    border-color: none;
+}
+
+.card-3 img{
+    border: none;
+}
+.card-3 .name{
+    color: var(--grey-500);
+}
+
+.card-3 h1{
+    color: var(--grey-500);
+}
+
+
+.card-4{
+    background-color: var(--dark-blue);
+    color: var(--grey-200);
+}
+
+.card-4 .name{
+    color: var(--grey-200);
+}
+
+.card-4 h1{
+    color: var(--grey-200);
+}
+
+
+.card-5{
+    background-color: var(--white);
+    color: var(--grey-400);
+    border-color: none;
+}
+.card-5 img{
+    border: none;
+}
+
+.card-5 .name{
+    color: var(--grey-500);
+}
+
+.card-5 h1{
+    color: var(--grey-500);
+}
+
+.card-account{
+    display: flex;
+    gap: 1rem;
+}
+
+.card-description{
+    font-size: 0.7875rem;
+}
+
+.badge{
+    font-size: 0.6875rem;
+}
+
+
+@media (min-width: 80rem){
+    .grid-container{
+        grid-template-areas: 'card1 card1 card2 card5'
+                             'card3 card4 card4 card5';
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        width: 80%;
+    }
+    .card-1{
+        grid-area: card1;
+    }
+    .card-2{
+        grid-area: card2;
+    }
+    .card-3{
+        grid-area: card3;
+    }
+    .card-4{
+        grid-area: card4;
+    }
+    .card-5{
+        grid-area: card5;
+    }
+    h1{
+        font-size: 1.25rem;
+    }
+    .card-description{
+        font-size: 0.84375rem;
+        line-height: 1.3;
+    }
+}
+
